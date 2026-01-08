@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "server": "node --loader tsx server/index.ts",
+    "server": "node --import tsx server/index.ts",
     "test": "vitest"
   },
   "keywords": [],
